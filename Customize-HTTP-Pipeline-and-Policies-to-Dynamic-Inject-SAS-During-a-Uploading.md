@@ -1,19 +1,19 @@
 Here we demonstrate how to inject new SAS for a ongoing uploading. Sometimes a SAS will be expiry before a large uploading finishes, for this scenario, we want to request a new SAS token during the uploading instead of start a new uploading.
 
-You can refer to previous wiki about details of pipeline and policies. In this sample, we give a SAS injection sample for browsers like Chrome which supports await/async.
+You can refer to [previous wiki about details of pipeline and policies](https://github.com/Azure/azure-storage-js/wiki/Customize-HTTP-Pipeline-and-Policies). In this sample, we give a SAS injection sample for browsers like Chrome which supports await/async.
 
 * Same code imports Azure Storage Blob SDK with JavaScript bundle
 * Before execution:
-  * Storage account has been set up CORS setting properly
-  * Implement method `getNewSasForBlob` before execution
-  * Update `url` in `upload()` method before execution
+  * Make sure storage account has been set up CORS setting properly
+  * Implement method `getNewSasForBlob`
+  * Update `url` in `upload()` method
 
 index.html
 ```html
 <html>
   <body>
     <form><input type="file" id="file" /></form>
-    <button id="upload" onclick="upload().then()">Upload</button>
+    <button id="upload" onclick="upload()">Upload</button>
     <script src="azure-storage.blob.js"></script>
     <script src="index.js"></script>
   </body>

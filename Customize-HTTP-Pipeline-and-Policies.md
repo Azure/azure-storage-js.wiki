@@ -2,7 +2,7 @@ One of the biggest change between latest Azure Storage JavaScript SDK V10 with l
 
 A request policy is a filter triggered before and after a HTTP request. With a filter, we can **do anything we what to HTTP requests and responses**. For example, add a customized header, update URL or create logs. A HTTP pipeline is a group of policy factories.
 
-Here we provide a sample to demonstrate how to customize the `x-ms-client-id` header for all outgoing HTTP requests.
+Here we provide a sample to demonstrate how to customize the `x-ms-client-request-id` header for all outgoing HTTP requests.
 * Provide a valid service URL string with SAS token before execute the sample.
 * Following sample is in pure JavaScript.
 * Put classes into one file for demo purpose only.

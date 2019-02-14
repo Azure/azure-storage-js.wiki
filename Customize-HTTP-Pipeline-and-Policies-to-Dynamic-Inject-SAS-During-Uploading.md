@@ -2,7 +2,7 @@ Here we demonstrate how to inject new SAS for an ongoing uploading. Sometimes a 
 
 You can refer to [previous wiki about details of pipeline and policies](https://github.com/Azure/azure-storage-js/wiki/Customize-HTTP-Pipeline-and-Policies). In this sample, we give a SAS injection sample for browsers like Chrome which supports await/async.
 
-* Same code imports Azure Storage Blob SDK with JavaScript bundle
+* Sample code imports Azure Storage Blob SDK with JavaScript bundle
 * Before execution:
   * Make sure storage account has been set up CORS setting properly
   * Implement method `getNewSasForBlob`
